@@ -2,7 +2,9 @@
 
 Want to contribute to Open UI Kit? Thanks! Here's what you need to know.
 
-We welcome contributions from the open source community and appreciate your interest in making Open UI Kit better for everyone.
+We welcome contributions from the open source community and appreciate your interest in making Open UI Kit better for everyone. In that spirit of mutual respect, we endeavor to review incoming issues and pull requests within 10 days, and will close any lingering issues or pull requests after 60 days of inactivity.
+
+Please note that all of your interactions in the project are subject to our [Code of Conduct](CODE_OF_CONDUCT.md). This includes creation of issues or pull requests, commenting on issues or pull requests, and extends to all interactions in any real-time space e.g., Slack, Discord, etc.
 
 ## Types of Contributions
 

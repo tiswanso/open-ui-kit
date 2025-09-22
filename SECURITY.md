@@ -32,7 +32,7 @@ indicating the next steps in handling your report.
 
 If you've been unable to successfully draft a vulnerability report via GitHub
 or have not received a response during the alloted response window, please
-reach out via the [Open UI Kit team](https://github.com/orgs/outshift-open/teams/open-ui-kit-admins).
+reach out via the [Cisco Open security contact email](mailto:oss-security@cisco.com).
 
 After the initial reply to your report, the maintainers will endeavor to keep
 you informed of the progress towards a fix and full announcement, and may ask
